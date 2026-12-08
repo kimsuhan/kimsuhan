@@ -28,15 +28,16 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
 ### Latest Activity Snapshot
 
 <!--LATEST_ACTIVITY:START-->
-- Last updated: 2026-12-07 09:53 UTC
+- Last updated: 2026-12-08 11:53 UTC
 - Recent public events (last 100): Push 6, PR 0, Issues 0
 - Recently active repositories:
-  - [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)
   - [kimsuhan/herdr-scheduler](https://github.com/kimsuhan/herdr-scheduler)
+  - [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)
   - [meengi07/herdr-bots](https://github.com/meengi07/herdr-bots)
   - [kimsuhan/herdr-worktree-hook](https://github.com/kimsuhan/herdr-worktree-hook)
   - [leonasdev/copy-buttons](https://github.com/leonasdev/copy-buttons)
 <!--LATEST_ACTIVITY:END-->
+
 
 
 
