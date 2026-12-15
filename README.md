@@ -28,15 +28,16 @@ Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.
 ### Latest Activity Snapshot
 
 <!--LATEST_ACTIVITY:START-->
-- Last updated: 2026-12-14 15:45 UTC
-- Recent public events (last 100): Push 4, PR 2, Issues 0
+- Last updated: 2026-12-15 20:22 UTC
+- Recent public events (last 100): Push 1, PR 2, Issues 0
 - Recently active repositories:
+  - [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG)
   - [refined-github/refined-github](https://github.com/refined-github/refined-github)
   - [bunnyloop7/giterview](https://github.com/bunnyloop7/giterview)
   - [kimsuhan/refined-github](https://github.com/kimsuhan/refined-github)
   - [kimsuhan/herdr-scheduler](https://github.com/kimsuhan/herdr-scheduler)
-  - [herdrdev/herdr-app](https://github.com/herdrdev/herdr-app)
 <!--LATEST_ACTIVITY:END-->
+
 
 
 
